@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>MONSTROPOLY - PLAY2EARN METAVERSE MONSTERS GAME</title>
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Create your unique monster then team up with friends, engage in thrilling battles with MOBA mechanics and use your combat skills to win in our play2earn metaverse 🏝️">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@monstropolisgg">
+    <meta name="twitter:title" content="Monstropoly Play2Earn Game">
+    <meta name="twitter:description" content="Create your unique monster then team up with friends, engage in thrilling battles with MOBA mechanics and use your combat skills to win in our play2earn metaverse 🏝️">
+    <meta name="twitter:creator" content="@monstropolisgg">
+    <meta name="twitter:image" content="https://i.imgur.com/dxnlwkv.png">
+    <meta property="og:title" content="Monstropoly Play2Earn Game">
+    <meta property="og:type" content="Article">
+    <meta property="og:url" content="https://monstropoly.io">
+    <meta property="og:image" content="https://i.imgur.com/dxnlwkv.png">
+    <meta property="og:description" content="Create your unique monster then team up with friends, engage in thrilling battles with MOBA mechanics and use your combat skills to win in our play2earn metaverse 🏝️">
+    <meta property="og:site_name" content="Monstropoly Play2Earn Game">
+    <meta property="fb:admins" content="132951670226590">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="shortcut icon" href="assets/img/icon/icon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Metal+Mania&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v6.0.0/css/all.css" crossorigin="anonymous">
+  </head>
+  <body>
+    <canvas id="canvas"></canvas>
+    <div class="container-fluid">
+      <header class="header_section header_transparent sticky-header">
+        <div class="navig" style="z-index: 9999;">
+          <ul class="ula">
+            <li class="opt"><a id="navig-discord" target="_blank" href="https://discord.gg/XHYxTuQKft"><i class="fab fa-discord" aria-hidden="true"></i><span></span></a></li>
+              <li class="opt"><a id="navig-facebook" target="_blank" href="https://www.facebook.com/Monstropoly-109767801519780"><i class="fab fa-facebook-f" aria-hidden="true"></i><span></span></a></li>
+              <li class="opt"><a id="navig-twitter" target="_blank" href="https://twitter.com/MONSTROPOLYgg"><i class="fab fa-twitter" aria-hidden="true"></i><span></span></a></li>
+              <li class="opt"><a id="navig-insta" target="_blank" href="https://instagram.com/monstropolygg"><i class="fab fa-instagram" aria-hidden="true"></i><span></span></a></li>
+              <li class="opt"><a id="navig-telegram" target="_blank" href="https://t.me/monstropoly_channels"><i class="fab fa-telegram" aria-hidden="true"></i><span></span></a></li>
+              <li class="opt"><a id="navig-youtube" target="_blank" href="https://www.youtube.com/channel/UCx1XAqTGKxJM-uS4AOJOhBA"><i class="fab fa-youtube" aria-hidden="true"></i><span></span></a></li>
+          </ul>
+        </div>
+        <div class="container">
+          <nav>
+            <div class="center">
+              <a href="#landing" class="nav-item"><img src="https://cdn.discordapp.com/attachments/764131050132602882/913773215585824778/monstropoly_test1.png" alt="" id="logo" height="100"></a>
+              <a href="#features" class="nav-item links">FEATURES</a>
+              <a href="#game" class="nav-item links">GAME</a>
+              <a href="#nfts" class="nav-item links">NFTS</a>            
+              <!--<a href="#TOKENOMICS" class="nav-item links">TOKENOMICS</a>-->
+              
+              <a href="#roadmap" class="nav-item links">ROADMAP</a>
+              
+              <a href="#investors" class="nav-item links">INVESTORS</a>
+              
+              <a href="#faq" class="nav-item links">FAQ</a>
+
+              <a href="#" class="nav-item launch-btn">LAUNCH DAPP</a>
+            </div>
+            
+          </nav>
+          <div id="hamburger-icon" onclick="toggleMobileMenu(this)">
+            <div class="bars">
+              <div class="bar1"></div>
+              <div class="bar2"></div>
+              <div class="bar3"></div>
+            </div>
+            <ul class="mobile-menu">
+                <li><a href="#features">FEATURES</a></li>
+                <li><a href="#game">GAME</a></li>
+                <li><a href="#nfts">NFTS</a></li>
+                <!--<li><a href="#TOKENOMICS">TOKENOMICS</a></li>-->
+                <li><a href="#roadmap">ROADMAP</a></li>
+                <li><a href="#investors">INVESTORS</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <script>
+            function toggleMobileMenu(menu) {
+                menu.classList.toggle('open');
+            }
+          </script>
+        </div>
+      </header>
+      <div class="row no-padding" id="landing">
+        <div class="col-md-7 center">
+          <img src="./IMG/welcome.webp" alt="" style="max-width: 600px" class="feauter-slide-image">
+          <p class="purple-bg">Create your unique monster then team up with friends, engage in thrilling battles with MOBA mechanics and use your combat skills to win in our play2earn metaverse.</p>
+        </div>
+      </div>
+      <div class="row" id="features">
+        <div class="col-md-10 center">
+          <h2 class="section-title">KEY FEATURES</h2>
+          <div class="feauter-slider col-md-7 right" id="feauter-slider">
+            <div id="feauter-slide-0" class="feauter-slide right">
+              <img src="https://cdn.discordapp.com/attachments/898473273715728444/908776045778464839/Character1.png" alt="" class="feauter-slide-image">
+              <div class="feature-text purple-bg">
+                <h1 class="feauter-title">ESPORTS</h1>
+                <p class="feauter-p">Great gameability on a mobile shooter with PvE and PvP (solo and team deathmatch) modes. Get rewards for daily quests, achievements and leaderboards.</p>
+              </div>
+              
+            </div>
+            <div id="feauter-slide-1" class="feauter-slide right" style="margin-top:10vh">
+              <img src="https://cdn.discordapp.com/attachments/898473273715728444/908777043955679252/Cofre.png" alt="" class="feauter-slide-image">
+              <div class="feature-text purple-bg">
+                <h1 class="feauter-title">METAVERSE</h1>
+                <p class="feauter-p">VR enabled space to meet other monsters, espectate deathmatch tournaments & play interactive casual games with your weapons.</p>
+              </div>
+            </div>
+            <div id="feauter-slide-2" class="feauter-slide right" style="margin-top:15vh">
+              <img src="https://cdn.discordapp.com/attachments/898473273715728444/908776216490803231/Weapons1.png" alt="" class="feauter-slide-image">
+              <div class="feature-text purple-bg">
+                <h1 class="feauter-title">GAMEFI</h1>
+                <p class="feauter-p">NFT staking, farming incentives & marketplace. Unified play2earn ecosystem within the end-to-end Crypto-game Platform Elixir.</p>
+              </div>
+            </div>
+            <!--<div class="feature-slider-arrows right">
+                <img id="feature-slider-arrowLeft" src="./IMG/Arrows/SliderArrowLeft.png">
+                <img id="feature-slider-arrowRight" src="./IMG/Arrows/SliderArrowRight.png">  
+            </div>-->
+          </div>
+        </div>
+      </div>
+      <div class="row" id="game" style="margin-bottom: 100px;">
+        <div class="col-md-10 center">
+          <h2 class="section-title">EARLY GAMEPLAY</h2>
+          <div id="video-poster">
+              <a id="play-video-border" href="https://www.youtube.com/watch?v=vQGgo7_fzp8" tabindex="0"><img src="./IMG/play-btn.webp" alt="" id="play-video"></a>        
+          </div>
+          <div class="col-md-9 early-gameplay-buttons center">
+            <a href="" class="launch-btn"><i class="fa-brands fa-windows"></i> Windows</a>
+            <a href="" class="launch-btn"><i class="fa-brands fa-apple"></i> Mac</a>
+            <a href="" class="launch-btn"><i class="fab fa-google-play"></i> Android</a>
+            <a href="" class="launch-btn"><i class="fa-brands fa-app-store-ios"></i> iPhone</a>
+          </div>
+        </div>
+      </div>
+      <div class="row" id="nfts">
+        <div class="col-md-10 center">
+          <h2 class="section-title purple-bg">MEET OUR NFTS</h2>
+          <!--<div class="NFT-slider col-md-7 right">
+            <div id="NFT-slide-0" class="NFT-slide right">
+              <div class="feature-text">
+                <h1 class="NFT-title">MONSTER</h1>
+                <p class="NFT-p">Our civilization of unique, cute Monsters will be the result of combination of different body parts, conferring each a special character and set of skills (speed, armor, health and dodge). Be smart with your resources and skillful at battle and boost your stats to the max rarity top.</p>
+                <p class="NFT-p purple">Fusion them with weapons</p>
+              </div>
+              
+            </div>
+            <div id="NFT-slide-1" class="NFT-slide right">
+              <div class="feature-text">
+                <p class="NFT-p">An arsenal of ranged and melee weapons are put at your disposal to smartly combine with your characters and complement their weaknesses with weapons’ best stats. Enjoy their colorful caricature-like style and constantly improve their stats to have better chances to win and progress in rarity!</p>
+                <h1 class="NFT-title">WEAPON</h1>
+                <p class="NFT-p purple">Combine with monsters</p>
+              </div>
+            </div>
+            <!--<div class="NFT-slider-arrows right">
+                <img id="NFT-slider-arrowLeft" src="./IMG/Arrows/SliderArrowLeft.png">
+                <img id="NFT-slider-arrowRight" src="./IMG/Arrows/SliderArrowRight.png">  
+            </div>
+          </div>-->
+          <div class="col-md-10 center NFT-images">
+            <div class="NFT-content m-3">
+              <div class="NFT-description">
+                <h1 class="NFT-title">Bulldozer</h1>
+                <p class="NFT-text">Also known as tanks, they are capable of resisting more damage from their opponents, and their large size helps them provide cover to allies. Their Monstromagic is focused on protecting their team or resisting more damage.</p>
+              </div>
+            </div>
+            <div class="NFT-content m-3">
+              <div class="NFT-description">
+                <h1 class="NFT-title">Dazzling</h1>
+                <p class="NFT-text">Also known as assassins,they are the smartest type, with skinny bodies that allow them to navigate the battlefield with great speed. Their Monstromagic grants them faster damage recovery.
+                </p>
+              </div>
+              </div>
+            <div class="NFT-content m-3">
+              <div class="NFT-description">
+                <h1 class="NFT-title">Gunner</h1>
+                <p class="NFT-text">Also known as damage dealer, they have the ability to deal more damage, and have developed their Damage Monstropower more than other types. Their Monstromagic is focused on dealing maximum damage to opponents.
+                </p>
+              </div>
+            </div>
+            <div class="NFT-content m-3">
+              <div class="NFT-description">
+                <h1 class="NFT-title">Bob</h1>
+                <p class="NFT-text">Also known as support, they are the ones that take care of their allies. Without them, the team lacks unity. In addition to being the heart of a good team, Support monsters defend themselves on the Battlefield.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--<div class="row" id="TOKENOMICS">
+        <div class="col-md-10 center">
+          <h2 class="section-title">TOKENOMICS</h2>
+          <div class="col-md-10 center token-content">
+            <div id="token-table">
+              <table class="table table-hover">
+                <thead>
+                  <tr>
+                      <th scope="col h4">Distribution</th>
+                      <th scope="col h4">Percentage</th>
+                  </tr>
+                  </thead>
+                    <tbody>
+                      <tr>
+                          <td>Private Sale</td>
+                          <td class="text-right">13.8%</td>
+                      </tr>
+                      <tr>
+                          <td>Public Sale</td>
+                          <td class="text-right">1.6%</td>
+                      </tr>
+                      <tr>
+                          <td>Liquidity</td>
+                          <td class="text-right">4%</td>
+                      </tr>
+                      <tr>
+                          <td>Marketing</td>
+                          <td class="text-right">14%</td>
+                      </tr>
+                      <tr>
+                          <td>Team</td>
+                          <td class="text-right">15%</td>
+                      </tr>
+                      <tr>
+                          <td>Advisors</td>
+                          <td class="text-right">6%</td>
+                      </tr>
+                      <tr>
+                          <td>Play2Earn</td>
+                          <td class="text-right">45.6%</td>
+                      </tr>
+                  </tbody>
+              </table>
+            </div>
+            <div id="token-chart"><canvas id="myChart"></canvas></div>
+          </div>          
+        </div>
+      </div>-->
+      <div class="row" id="presale">
+          <div class="col-md-7 center">
+            <h1 class="purple-bg" id="presale-title">NFT PRE-SALE.</h1>
+            <p class="purple-bg">Magic Boxes will loot any type of Monsters depending on the rarity of the chest! If you are looking for a specific type of monsters we will have redeemable cards that unlock a random monster from a specific type.</p>
+            <div id="presale-btn">
+              <a href="https://www.google.com/" class="presale-launch-btn">Read more <span><img src="./IMG/Arrows/arrrow-icon.webp" alt=""></span></a>
+            </div>
+            
+          </div>          
+      </div>
+      <div class="row" id="roadmap">
+        <div class="col-md-10 center">
+          <h2 class="section-title purple-bg">
+            <p class="above-title">WGMI</p>ROADMAP
+          </h2>
+          <div class="col-md-10 center">
+            <div class="road-row">
+              <div class="timeline-label">
+                <h1 class="section-title">2021 Q3</h1>
+              </div>
+              <div class="items-row" id="timeline-row1">
+                <div class="timeline-items">
+                  <div class="timeline-item">
+                    <div class="timeline-item-icon">
+                      <i class="h1 fa fa-paw-claws" aria-hidden="true"></i>
+                    </div>
+                    <div class="timeline-item-text">
+                      <h3>Game at Alpha</h3>
+                      <p>The game is ready to battle at Alpha, PvE and PvP. Are you?</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-item-icon">
+                      <i class="h1 fa fa-browser" aria-hidden="true"></i>
+                    </div>
+                    <div class="timeline-item-text">
+                      <h3>Social & Website</h3>
+                      <p>We’ve setup the channels to interact with our community.</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-item-icon">
+                      <i class="h1 fa fa-calculator-alt" aria-hidden="true"></i>
+                    </div>
+                    <div class="timeline-item-text">
+                      <h3>Tokenomics & Whitepaper</h3>
+                      <p>A model designed to offer you different ways to enjoy and earn.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="road-row">
+              <div class="timeline-label">
+                <h1 class="section-title">2021 Q4</h1>
+              </div>
+              <div class="items-row" id="timeline-row2">
+                <div class="timeline-items">
+                  <div class="timeline-item">
+                    <div class="timeline-item-icon">
+                      <i class="h1 fa fa-money-bill-alt" aria-hidden="true"></i>
+                    </div>
+                    <div class="timeline-item-text">
+                      <h3>Private pre-sale</h3>
+                      <p>Initial investors at seed and private round show get engaged with Monstropoly.</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-item-icon">
+                      <i class="h1 fa fa-axe-battle" aria-hidden="true"></i>
+                    </div>
+                    <div class="timeline-item-text">
+                      <h3>Gleam.io Airdrop</h3>
+                      <p>A breeze of airdrop to allow our closest community opt preferentially to first token sale.</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item purple-bg">
+                    <div class="timeline-item-icon">
+                      <i class="h1 fa fa-box-heart" aria-hidden="true"></i>
+                    </div>
+                    <div class="timeline-item-text">
+                      <h3>NFT pre-sale</h3>
+                      <p>Test our freshly minted NFTs, and first combinations of our cartoonish Monsters and Weapons.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="timeline-items">
+                  <div class="timeline-item purple-bg">
+                    <div class="timeline-item-icon">
+                      <i class="h1 fa fa-volcano" aria-hidden="true"></i>
+                    </div>
+                    <div class="timeline-item-text">
+                      <h3>Dapp Launch</h3>
+                      <p>All tools to give you access to fully operational P2E mechanics. Staking at your fingertips.</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item dummy-item"></div>
+                  <div class="timeline-item dummy-item"></div>
+                </div>
+              </div>  
+            </div>
+
+            
+            <div class="road-row">
+              <div class="timeline-label">
+                <h1 class="section-title">2022 Q1</h1>
+              </div>
+              <div class="items-row" id="timeline-row3">
+                <div class="timeline-items">
+                  <div class="timeline-item purple-bg">
+                    <div class="timeline-item-icon">
+                      <i class="h1 fa fa-globe-stand" aria-hidden="true"></i>
+                    </div>
+                    <div class="timeline-item-text">
+                      <h3>Public IDO</h3>
+                      <p>Time to allow broader public engagement with Monstropoly. Be fast or you’ll miss it!.</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item purple-bg">
+                    <div class="timeline-item-icon">
+                      <i class="h1 fa fa-swords" aria-hidden="true"></i>
+                    </div>
+                    <div class="timeline-item-text">
+                      <h3>Game launch</h3>
+                      <p>And here we go, let’s play and earn! Save the World, Free for All and Team Deathmatch await you!</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item purple-bg">
+                    <div class="timeline-item-icon">
+                      <i class="h1 fa fa-sync" aria-hidden="true"></i>
+                    </div>
+                    <div class="timeline-item-text">
+                      <h3>List token in DEX + CEX</h3>
+                      <p>Best options to purchase $MPOLIS or bring your rewards out of the game will be made available to you.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="timeline-items">
+                  <div class="timeline-item purple-bg">
+                    <div class="timeline-item-icon">
+                      <i class="h1 fa fa-sunglasses" aria-hidden="true"></i>
+                    </div>
+                    <div class="timeline-item-text">
+                      <h3>NFT upgrades</h3>
+                      <p>Your NFTs will at this point be eager to grow in power, lethality and worth. Give them a chance!</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item purple-bg">
+                    <div class="timeline-item-icon">
+                      <i class="h1 fa fa-ticket" aria-hidden="true"></i>
+                    </div>
+                    <div class="timeline-item-text">
+                      <h3>Season Pass</h3>
+                      <p>Discover new skins, levels and challenges to keep on enjoying as your progress in-game.</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item dummy-item"></div>
+                </div>
+              </div>  
+            </div>
+
+            
+
+            <div class="road-row">
+              <div class="timeline-label">
+                <h1 class="section-title">2022 Q2</h1>
+              </div>
+              <div class="items-row" id="timeline-row4">
+                <div class="timeline-items">
+                  <div class="timeline-item purple-bg">
+                    <div class="timeline-item-icon">
+                      <i class="h1 fa fa-head-vr" aria-hidden="true"></i>
+                    </div>
+                    <div class="timeline-item-text">
+                      <h3>Metaverse Launch</h3>
+                      <p>Social VR space where monsters showcase their weapons can hang out with others. Interactive casual games are available.</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item purple-bg">
+                    <div class="timeline-item-icon">
+                      <i class="h1 fa fa-graduation-cap" aria-hidden="true"></i>
+                    </div>
+                    <div class="timeline-item-text">
+                      <h3>Guild Scholarships</h3>
+                      <p>Community Leagues, scholarships and a lot more content to expand the joy and increase our community.</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item purple-bg">
+                    <div class="timeline-item-icon">
+                      <i class="h1 fa fa-users-class" aria-hidden="true"></i>
+                    </div>
+                    <div class="timeline-item-text">
+                      <h3>Esport Tournament</h3>
+                      <p>Team championship with special events and juicy prizes will consolidate first Monstropoly champions.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="timeline-items">
+                  <div class="timeline-item purple-bg">
+                    <div class="timeline-item-icon">
+                      <i class="h1 fa fa-raygun" aria-hidden="true"></i>
+                    </div>
+                    <div class="timeline-item-text">
+                      <h3>Fusion Upgrades</h3>
+                      <p>Allow breeding-based mechanics to monsters with evolution stages to allow the generation of new monsters.</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item dummy-item"></div>
+                  <div class="timeline-item dummy-item"></div>
+                </div>
+              </div>  
+            </div>
+
+
+
+          </div>
+        </div>
+      </div>
+      <div class="row" id="advisors">
+        <div class="col-md-10 center">
+          <h2 class="section-title purple-bg">
+            <p class="above-title">#GM</p>ADVISORS
+          </h2>
+          <div class="col-md-10 center NFT-images">
+            <div class="NFT-content">
+              <img class="center" src="./IMG/allan.webp" alt="">
+              <div class="NFT-description">
+                <h1 class="NFT-title">Allan Ta</h1>
+                <p class="NFT-text" style="text-align: center;">Roseon Finance</p>
+              </div>
+              </div>
+            <div class="NFT-content" id="middle-advisor">
+              <img class="center" src="./IMG/lester.png" alt="">
+              <div class="NFT-description">
+                <h1 class="NFT-title">Lester Lim</h1>
+                <p class="NFT-text"style="text-align: center;" >X21 Digital</p>
+              </div>
+              </div>
+            <div class="NFT-content">
+              <img class="center" src="./IMG/kevin.png" alt="">
+              <div class="NFT-description">
+                <h1 class="NFT-title">Kevin Abdulrahman</h1>
+                <p class="NFT-text" style="visibility: hidden; text-align: center;">6 rarities from common to legendary. Scale as your stats progress!</p>
+              </div>
+              </div>
+          </div>
+        </div>
+      </div>
+      <div class="row" id="investors" style="margin-top:175px">
+        <div class="col-md-10 center">
+          <h2 class="section-title">
+            <p class="above-title">#LFG</p>INVESTORS
+          </h2>
+        </div>
+        
+        <div class="col-md-10 center">
+          <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+            <ol class="carousel-indicators">
+            </ol>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img class="d-block" src="./IMG/Investors/Slide1.webp" alt="First slide">
+              </div>
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide2.webp" alt="Second slide">
+              </div>
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide3.webp" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide4.png" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide5.webp" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide6.webp" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide7.webp" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide8.webp" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide9.webp" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide10.webp" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide11.webp" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide12.webp" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide13.jpg" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide14.png" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide14.webp" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide15.webp" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide16.png" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide17.png" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide18.webp" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide19.webp" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide20.jpg" alt="Third slide">
+              </div>
+
+              <div class="carousel-item">
+                <img class="d-block" src="./IMG/Investors/Slide21.jpg" alt="Third slide">
+              </div>
+            </div>
+            <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="sr-only">Previous</span>
+            </a>
+            <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="sr-only">Next</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="row" id="faq">
+        <div class="col-md-10 center">
+          <h2 class="section-title">
+            <p class="above-title">Questions?</p>FAQ
+          </h2>
+          <div class="col-md-10 center">
+            <div class="accordion" id="accordionExample">
+              <div class="card">
+                <div class="card-header" id="headingOne">
+                  <h2 class="mb-0">
+                    <button class="btn btn-link btn-block text-left collapsed" type="button" data-toggle="collapse" data-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                      <i class="fas fa-eye-evil" aria-hidden="true"></i> &nbsp; WHAT IS MONSTROPOLY
+                    </button>
+                  </h2>
+                </div>
+            
+                <div id="collapseOne" class="collapse show" aria-labelledby="headingOne" data-parent="#accordionExample">
+                  <div class="card-body">
+                    Monstropoly is MOBA play2earn game with a universe full of monsters & weapons with a strong social approach developed by Satoshis Games. This games combines the best features from NFTs and Metaverses through an addictive gameplay and a VR webclient to showcase your monsters, participate on community events & interact with guilds.
+                  </div>
+                </div>
+              </div>
+              <div class="card">
+                <div class="card-header" id="headingTwo">
+                  <h2 class="mb-0">
+                    <button class="btn btn-link btn-block text-left collapsed" type="button" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                      <i class="fas fa-dice-d8" aria-hidden="true"></i> &nbsp; WHY MONSTROPOLY IS DIFFERENT FROM OTHER PLAY2EARN GAMES?
+                    </button>
+                  </h2>
+                </div>
+                <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionExample">
+                  <div class="card-body">
+                    We are not newcomers into blockchain games, we have +3 years of experiences creating unique rewarding games. As creators of lightnite, crypto version of fornite. We have enough experience to create the best gaming quality & balanced rewarding experience to make a unique experience
+                    <br><br>
+                    Additionally, our game will provide a VR webclient (AKA metaverse) that connects the whole participants on this gaming experience. Inside of this metaverse, create tools for guilds to have more visibility, create minigames that involve the users NFTs, create universal experiences to have the community more engaged & close to each other.
+                  </div>
+                </div>
+              </div>
+              <div class="card">
+                <div class="card-header" id="headingThree">
+                  <h2 class="mb-0">
+                    <button class="btn btn-link btn-block text-left collapsed" type="button" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                      <i class="fas fa-ticket" aria-hidden="true"></i> &nbsp; WHAT CAN I DO WITH YOUR TOKEN?
+                    </button>
+                  </h2>
+                </div>
+                <div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#accordionExample">
+                  <div class="card-body">
+                    There are two utility tokens involved in Monstropoly: $MPOLY is the core utility token, while $MPGLD is an in-game token. $MPOLY will be used to purchase NFTs and game tokens $MPGLD and participate in relevant game decision making processes. $MPGLD will be used to buy in-game items and receive rewards for gaming.
+                  </div>
+                </div>
+              </div>
+
+              <div class="card">
+                <div class="card-header" id="headingFour">
+                  <h2 class="mb-0">
+                    <button class="btn btn-link btn-block text-left collapsed" type="button" data-toggle="collapse" data-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                      <i class="fas fa-game-board" aria-hidden="true"></i> &nbsp; HOW YOUR METAVERSE WILL LOOK LIKE?
+                    </button>
+                  </h2>
+                </div>
+                <div id="collapseFour" class="collapse" aria-labelledby="headingFour" data-parent="#accordionExample">
+                  <div class="card-body">
+                    Our theme is very monster focused! So we will have a fantasy world full of magic elements and much more!! We are just starting designing this parallel universe. Stay put on our community channel to know more details!
+                  </div>
+                </div>
+              </div>
+
+              <div class="card">
+                <div class="card-header" id="headingFive">
+                  <h2 class="mb-0">
+                    <button class="btn btn-link btn-block text-left collapsed" type="button" data-toggle="collapse" data-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                      <i class="fas fa-file-check" aria-hidden="true"></i> &nbsp; DO YOU HAVE SECURITY AUDITS?
+                    </button>
+                  </h2>
+                </div>
+                <div id="collapseFive" class="collapse" aria-labelledby="headingFive" data-parent="#accordionExample">
+                  <div class="card-body">
+                    Yes! All smart contracts have been audited by Armors Labs. You can read our security audit report available in our open source repository in GitHub.
+                    <a href="https://github.com/Monstropoly/monstropoly-contracts/blob/master/audits/Monstropoly%20Token_audit.pdf" target="_blank" class="presale-launch-btn">VIEW REPORT</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card">
+                <div class="card-header" id="headingSix">
+                  <h2 class="mb-0">
+                    <button class="btn btn-link btn-block text-left collapsed" type="button" data-toggle="collapse" data-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                      <i class="fas fa-users-crown" aria-hidden="true"></i> &nbsp; WHO IS BEHIND THIS GAME?
+                    </button>
+                  </h2>
+                </div>
+                <div id="collapseSix" class="collapse" aria-labelledby="headingSix" data-parent="#accordionExample">
+                  <div class="card-body">
+                    We are Satoshis Games! We started making blockchain games back in 2018. We have been leading Bitcoin Gaming since then, with milestones like the launch of elixir, the first crypto steam platform or the creation of tier 1 play2earn games like Light Nite.
+                    <br><br>
+                    We recently won the 1st prize on the category blockchain gaming adoption at the Bitcoin 2021 conference. See some relevant people who were in the judge panel like Tim Draper from Drapper Associates , Paul Veradittakit from Pantera Capital or Oleg Mikhalsky from Fulgur Ventures.
+                    <br>
+                    <div class="FaQ-image center">
+                      <img class="center" src="./IMG/trophy.jpeg" alt="">
+                      <div class="NFT-description">
+                        <h1 class="NFT-title">1st prize on blockchain gaming adoption</h1>
+                        <p class="NFT-text" style="text-align: center;">Bitcoin 2021 Conference</p>
+                      </div>
+                    </div>
+                    <a href="https://satoshis.games/" target="_blank" class="presale-launch-btn">READ MORE</a>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+      <div class="row" id="pre-footer">
+        <div class="col-md-10 center" style="color: white">
+          <div class="pwd-by center">
+            <p style="margin-left: 11vw">Powered by</p>
+            <div class="imgs center">
+              <div class="purple-bg"><img src="./IMG//Logos/metamask.png" alt=""></div>
+              <div class="purple-bg"><img src="./IMG//Logos/bsc.png" alt=""></div>
+            </div>
+            <div class="imgs center" style="margin-top: 2vh">
+              <div class="purple-bg"><img src="./IMG//Logos/Unity-Logo-White.webp" alt=""></div>
+              <div class="purple-bg"><img src="./IMG//Logos/elixir.png" alt=""></div>  
+            </div>
+            <div class="col-md-10 white-paper center">
+              <h1>READ THE FULL
+                WHITEPAPER.</h1>
+              <a href="https://docs.monstropoly.io/" class="presale-launch-btn">Read more <span><img src="./IMG/Arrows/arrrow-icon.webp" alt=""></span></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-10 center" style="color: white">
+          <div class="col-md-10 final-content center">
+            <div class="description">
+              <div class="final-content-logo">
+                <img src="https://cdn.discordapp.com/attachments/764131050132602882/913773215585824778/monstropoly_test1.png" alt="">
+              </div>
+              <div class="final-content-text">
+                <p class="purple-bg">MOBA Esports game based on blockchain technology. You can gather your friends, form a team, battle with others and earn money with just your skills.</p>
+                <div class="final-content-media">
+                  <a aria-label="facebook" class="facebook" href="https://www.facebook.com/Monstropolis-109767801519780"><i class="fa fa-facebook"></i></a>
+                  <a aria-label="dribble" class="dribbble" href="https://t.me/monstropoly_channels"><i class="fa fa-telegram"></i></a>
+                  <a aria-label="youtube" class="youtube" href="https://discord.gg/XHYxTuQKft"><i class="fab fa-discord" aria-hidden="true"></i></a>
+                  <a aria-label="twitter" class="twitter" href="https://twitter.com/MONSTROPOLYgg"><i class="fa fa-twitter"></i></a>
+                </div>
+              </div>
+            </div>   
+            <div class="final-content-docs">
+              <ul>
+                <li><a href="https://github.com/Monstropoly">GitHub</a></li>
+                <li><a href="https://docs.Monstropoly.io/game/heroes-and-their-rarity">Monsters</a></li>
+                <li><a href="https://docs.Monstropoly.io/game/weapons-and-their-rarity">Weapons</a></li>
+                <li><a href="https://docs.Monstropoly.io/game/types-of-chests-and-their-probabilities">Magic Boxes</a></li>
+                <li><a href="https://docs.Monstropoly.io/game/fusions-rarity-upgrades">NFT Evolution</a></li>
+              </ul>
+            </div>         
+          </div>
+        </div>
+      </div>
+      <div class="row footer">
+        <div class="col-md-10 center">
+          <div class="col-md-10 center">
+            <p> © 2021 MONSTROPOLY</p> 
+
+
+            <ul class="d-flex">
+              <li><a href="./DOCS/terms.html" target="_blank">Terms &amp; Condition  </a></li>
+              <li>||</li>
+              <li><a href="./DOCS/privacy.html" target="_blank">Privacy Policy  </a></li>
+            </ul>
+          </div>      
+        </div>
+      </div>
+      <div id="video-popup">
+        <iframe class="center" id="gameplay-video" src="https://www.youtube.com/embed/vQGgo7_fzp8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+    <!-- Optional JavaScript -->
+    <script src="./JS/client.js" type = "module"></script>
+    <!--<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.6.0/chart.min.js" integrity="sha512-GMGzUEevhWh8Tc/njS0bDpwgxdCJLQBWG3Z2Ct+JGOpVnEmjvNx6ts4v6A2XJf1HOrtOsfhv3hBKpK9kE5z8AQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./JS/myChart.js"></script>-->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+  </body>
+</html>

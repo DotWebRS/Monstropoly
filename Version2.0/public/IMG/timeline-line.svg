@@ -1,0 +1,13 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 21 664" width="21" height="664">
+	<title>New Project</title>
+	<defs>
+		<image  width="1640" height="664" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABmgAAAKYAQMAAABNauWRAAAAAXNSR0IB2cksfwAAAANQTFRFAAAAp3o92gAAAAF0Uk5TAEDm2GYAAACbSURBVHic7cGBAAAAAMOg+VNf4QBVAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwG8WbgABfv/o8AAAAABJRU5ErkJggg=="/>
+	</defs>
+	<style>
+		.s0 { fill: #ffffff } 
+		.s1 { fill: #ffff00 } 
+	</style>
+	<use id="Background" href="#img1" x="-758" y="0" />
+	<path id="Shape 3" class="s0" d="m7.5 0h5v678.2h-5z" />
+	<path id="Shape 2" class="s1" d="m10.5 337c-5.8 0-10.5-4.7-10.5-10.5c0-5.8 4.7-10.5 10.5-10.5c5.8 0 10.5 4.7 10.5 10.5c0 5.8-4.7 10.5-10.5 10.5z" />
+</svg>
